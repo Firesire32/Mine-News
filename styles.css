@@ -1,0 +1,72 @@
+@media screen and (min-width: 576px)
+{
+    body
+    {
+        background-color: rgb(85, 189, 85);
+    }
+}
+
+@media screen and (min-width: 720px)
+{
+    body
+    {
+        background-color: rgb(203, 58, 58);
+    }
+}
+
+@media screen and (min-width: 992px)
+{
+    body
+    {
+        background-color: rgb(255, 255, 190);
+    } 
+}
+
+#villager
+{
+    border: 2px solid black;
+    padding: 15px;
+    margin: 20px;
+}
+
+#nether
+{
+    border: 2px solid black;
+    padding: 15px;
+    margin: 20px;
+}
+
+#minecart
+{
+    border: 2px solid black;
+    padding: 15px;
+    margin: 20px;
+}
+
+body
+{
+    font-size: 2vw;
+}
+
+h2
+{
+    font-size: 3vw;
+}
+
+img
+{
+    width: 50vw;
+    height: auto;
+    display: block;
+}
+
+section a
+{
+    display: inline-block;
+    margin-top: 10px;
+}
+
+section
+{
+    text-align: left;
+}
